@@ -21,10 +21,10 @@ namespace Tyuiu.FrezeTK.Sprint2.Task4.V28.Test
         public void ValidCondition2()
         {
             DataService ds = new DataService();
-            double x = 10;
-            double y = 1;
+            double x = 5;
+            double y = 5;
             double res = ds.Calculate(x, y);
-            double wait = 20.15;
+            double wait = 1.787;
             Assert.AreEqual(wait, res);
         }
     }
