@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task0.V8.Lib/Tyuiu.FrezeTK.Sprint2.Task0.V8.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task0.V8.Test/Tyuiu.FrezeTK.Sprint2.Task0.V8.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task0.V8/Tyuiu.FrezeTK.Sprint2.Task0.V8.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task1.V11.Lib/Tyuiu.FrezeTK.Sprint2.Task1.V11.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task1.V11.Test/Tyuiu.FrezeTK.Sprint2.Task1.V11.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task1.V11/Tyuiu.FrezeTK.Sprint2.Task1.V11.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task2.V21.Lib/Tyuiu.FrezeTK.Sprint2.Task2.V21.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task2.V21.Test/Tyuiu.FrezeTK.Sprint2.Task2.V21.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task2.V21/Tyuiu.FrezeTK.Sprint2.Task2.V21.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task3.V17.Lib/Tyuiu.FrezeTK.Sprint2.Task3.V17.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task3.V17.Test/Tyuiu.FrezeTK.Sprint2.Task3.V17.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task3.V17/Tyuiu.FrezeTK.Sprint2.Task3.V17.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task4.V28.Lib/Tyuiu.FrezeTK.Sprint2.Task4.V28.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task4.V28.Test/Tyuiu.FrezeTK.Sprint2.Task4.V28.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task4.V28/Tyuiu.FrezeTK.Sprint2.Task4.V28.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task5.V8.Lib/Tyuiu.FrezeTK.Sprint2.Task5.V8.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task5.V8.Test/Tyuiu.FrezeTK.Sprint2.Task5.V8.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task5.V8/Tyuiu.FrezeTK.Sprint2.Task5.V8.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task6.V14.Lib/Tyuiu.FrezeTK.Sprint2.Task6.V14.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task6.V14.Test/Tyuiu.FrezeTK.Sprint2.Task6.V14.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task6.V14/Tyuiu.FrezeTK.Sprint2.Task6.V14.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task7.V12.Lib/Tyuiu.FrezeTK.Sprint2.Task7.V12.Lib.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task7.V12.Test/Tyuiu.FrezeTK.Sprint2.Task7.V12.Test.csproj" />
+    <Project Path="Tyuiu.FrezeTK.Sprint2.Task7.V12/Tyuiu.FrezeTK.Sprint2.Task7.V12.csproj" />
+  </Folder>
+</Solution>
